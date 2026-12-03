@@ -98,7 +98,6 @@
     "hast-util-to-jsx-runtime": "^2.3.6",
     "isomorphic-git": "^1.36.3",
     "lightningcss": "^1.33.0",
-    "lightningcss-darwin-arm64": "^1.33.0",
     "micromorph": "^0.4.5",
     "minimatch": "^10.1.1",
     "preact": "^10.28.2",
@@ -140,8 +139,5 @@
     "esbuild@0.27.7": true,
     "esbuild@0.28.1": true,
     "sharp@0.34.5": true
-  },
-  "optionalDependencies": {
-    "lightningcss-linux-x64-gnu": "1.33.0"
   }
 }
